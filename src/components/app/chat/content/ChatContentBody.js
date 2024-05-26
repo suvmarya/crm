@@ -48,7 +48,8 @@ const ChatContentBody = ({ thread }) => {
   // const content = getconversation(user?.clientId, user?.name);
   
   useEffect(()=>{
-    setMessageContent(getconversation(user?.clientId, user?.name))
+    // setMessageContent(getconversation(user?.clientId, user?.name))
+    getconversation(user?.clientId, user?.name)
   },[])
   // console.log(content, 'this is content from content body ')
 
